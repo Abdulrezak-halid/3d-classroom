@@ -149,7 +149,7 @@ This project is created for educational purposes as part of the BST (Bilgisayar 
 ## Author
 
 **Abdulrezak Halit**
-- Course: Bilgisayar Grafikleri
+- Course: Computer Graphics
 - Project: Virtual Classroom 3D
 - Built with: Three.js & PDF.js
 
