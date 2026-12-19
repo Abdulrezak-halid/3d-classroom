@@ -1,4 +1,4 @@
-# 🎓 Virtual Classroom 3D - BST Project
+# 🎓 Virtual Classroom 3D
 
 A professional, interactive 3D virtual classroom built with Three.js, featuring an integrated PDF viewer, realistic lighting, and animated characters.
 
